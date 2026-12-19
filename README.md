@@ -2,7 +2,7 @@
 
 ## 1. Présentation du projet
 
-Ce projet a été réalisé dans le cadre du module **Système d'exploitation**, à l'Université des Sciences et de la Technologie Houari Boumediene (USTHB).
+Ce projet a été réalisé dans le cadre du module **Système d'exploitation**
 
 Il porte sur la reconnaissance des périphériques d'une machine sous Linux et sur la mise en place d'un mécanisme de partage du clavier entre deux machines.
 
